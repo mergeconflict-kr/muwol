@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b1216">
 <title>무월도</title>
+<meta name="description" content="달이 뜨지 않는 섬. 섬 지사로 발령받은 날, 돌아가는 배는 없었다. 웹에서 바로 플레이하는 비주얼노벨.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="무월도">
+<meta property="og:title" content="무월도 — 달이 뜨지 않는 섬">
+<meta property="og:description" content="섬 지사로 발령받은 날, 돌아가는 배는 없었다. 웹에서 바로 플레이하는 비주얼노벨.">
+<meta property="og:url" content="https://mergeconflict-kr.github.io/muwol/">
+<meta property="og:image" content="https://mergeconflict-kr.github.io/muwol/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="무월도 — 달이 뜨지 않는 섬">
+<meta name="twitter:description" content="섬 지사로 발령받은 날, 돌아가는 배는 없었다.">
+<meta name="twitter:image" content="https://mergeconflict-kr.github.io/muwol/og.jpg">
 <style>
 :root{
   --ink:#eef3f5; --quiet:#9fb2bb; --line:rgba(255,255,255,.12); --box:rgba(9,15,19,.86);
@@ -272,7 +286,7 @@ const ENDINGS = {
 };
 const COLORS = {현진:'#cfd8dc',해린:'#e8a0b4',유나:'#9cc7e8',세아:'#f0c46a',봄:'#9fdc9a',강만석:'#c98f6b',차정훈:'#a7a2c9','조 반장':'#b9a27a','박 경위':'#8aa0b8','용 선장':'#93b0a3',노춘식:'#b8b0a0','서 씨':'#a9a9a9',서진혁:'#a9a9a9'};
 /* 그림이 준비되면 여기에 경로를 넣으면 실루엣 대신 이미지가 나와요. 예: ART.char['해린'] = 'img/haerin.png' */
-const ART = { char:{ '해린':'img/char_haerin.webp', '유나':'img/char_yuna.webp', '세아':'img/char_seah.webp', '봄':'img/char_bom.webp', '봄 엄마':'img/char_bommom.webp', '선장 아들':'img/char_captson.webp', '강만석':'img/char_kang.webp', '차정훈':'img/char_cha.webp', '조 반장':'img/char_jo.webp', '박 경위':'img/char_park.webp', '서 씨':'img/char_seo.webp', '서진혁':'img/char_seo_awake.webp', '용 선장':'img/char_yong.webp', '노춘식':'img/char_dukgu.webp' }, cg:{'원칙 · 유나':'img/cg/r18.webp', '기록 · 유나':'img/cg/r19.webp', '남산 · 봄':'img/cg/r20.webp', '불을 켜둔 밤 · 해린':'img/cg/r21.webp', '둑 위의 렌즈 · 세아':'img/cg/r01.webp', '소금 위의 이름 · 세아':'img/cg/r02.webp', '송고 · 세아':'img/cg/r03.webp', '밀물 · 세아':'img/cg/r04.webp', '마감 끝 · 세아':'img/cg/r05.webp', '얼음 · 유나':'img/cg/r06.webp', '서랍 밑 · 유나':'img/cg/r07.webp', '신호 · 유나':'img/cg/r08.webp', '반년 뒤 · 유나':'img/cg/r09.webp', '엄마의 장부 · 봄':'img/cg/r10.webp', '남겨둔 사진 · 봄':'img/cg/r11.webp', '마지막 국밥 · 봄':'img/cg/r12.webp', '첫 편의점 · 봄':'img/cg/r13.webp', '빈 도시락 · 해린':'img/cg/r14.webp', '엄마의 편지 · 해린':'img/cg/r15.webp', '증언 · 해린':'img/cg/r16.webp', '하얀 운동화 · 해린':'img/cg/r17.webp',  '첫 만남 · 해린':'img/cg/cg01.webp', '해린의 밤':'img/cg/cg02.webp', '기다리라고 안 할게':'img/cg/cg03.webp', '같은 배':'img/cg/cg04.webp', '소금 창고':'img/cg/cg05.webp', '첫 치료 · 유나':'img/cg/cg06.webp', '유나의 밤':'img/cg/cg07.webp', '진료기록':'img/cg/cg08.webp', '역광 · 세아':'img/cg/cg09.webp', '세아의 밤':'img/cg/cg10.webp', '1면':'img/cg/cg11.webp', '주먹밥 · 봄':'img/cg/cg12.webp', '봄의 밤':'img/cg/cg13.webp', '섬 밖의 첫 끼':'img/cg/cg14.webp', '무월이 뜨는 날':'img/cg/cg15.webp', '매듭 · 해린':'img/cg/s01.webp', '담요 · 해린':'img/cg/s02.webp', '아침 · 해린':'img/cg/s03.webp', '소독약 · 유나':'img/cg/s04.webp', '이상 없음 · 유나':'img/cg/s05.webp', '창문 아래 · 세아':'img/cg/s06.webp', '새벽 창고 · 세아':'img/cg/s07.webp', '평상의 별 · 봄':'img/cg/s08.webp', '물때 · 봄':'img/cg/s09.webp', '편의점 약속 · 봄':'img/cg/s10.webp' }, bg:{ 'attic':'img/bg/attic.webp', 'boat':'img/bg/boat.webp', 'cargo':'img/bg/cargo.webp', 'city':'img/bg/city.webp', 'clinic':'img/bg/clinic.webp', 'dock':'img/bg/dock.webp', 'dorm':'img/bg/dorm.webp', 'hall':'img/bg/hall.webp', 'hill':'img/bg/hill.webp', 'hospital':'img/bg/hospital.webp', 'hq':'img/bg/hq.webp', 'hroom':'img/bg/hroom.webp', 'inn':'img/bg/inn.webp', 'levee':'img/bg/levee.webp', 'moon':'img/bg/moon.webp', 'news':'img/bg/news.webp', 'office':'img/bg/office.webp', 'office_n':'img/bg/office_n.webp', 'patrol':'img/bg/patrol.webp', 'police':'img/bg/police.webp', 'port':'img/bg/port.webp', 'rocks':'img/bg/rocks.webp', 'room_n':'img/bg/room_n.webp', 'salt_dawn':'img/bg/salt_dawn.webp', 'salt_day':'img/bg/salt_day.webp', 'seoul_n':'img/bg/seoul_n.webp', 'salt_dusk':'img/bg/salt_dusk.webp', 'title':'img/bg/title.webp', 'ware':'img/bg/ware.webp', 'ware_n':'img/bg/ware_n.webp' } };
+const ART = { char:{ '해린':'char_haerin.webp', '유나':'char_yuna.webp', '세아':'char_seah.webp', '봄':'char_bom.webp', '봄 엄마':'char_bommom.webp', '선장 아들':'char_captson.webp', '강만석':'char_kang.webp', '차정훈':'char_cha.webp', '조 반장':'char_jo.webp', '박 경위':'char_park.webp', '서 씨':'char_seo.webp', '서진혁':'char_seo_awake.webp', '용 선장':'char_yong.webp', '노춘식':'char_dukgu.webp' }, cg:{'원칙 · 유나':'r18.webp', '기록 · 유나':'r19.webp', '남산 · 봄':'r20.webp', '불을 켜둔 밤 · 해린':'r21.webp', '둑 위의 렌즈 · 세아':'r01.webp', '소금 위의 이름 · 세아':'r02.webp', '송고 · 세아':'r03.webp', '밀물 · 세아':'r04.webp', '마감 끝 · 세아':'r05.webp', '얼음 · 유나':'r06.webp', '서랍 밑 · 유나':'r07.webp', '신호 · 유나':'r08.webp', '반년 뒤 · 유나':'r09.webp', '엄마의 장부 · 봄':'r10.webp', '남겨둔 사진 · 봄':'r11.webp', '마지막 국밥 · 봄':'r12.webp', '첫 편의점 · 봄':'r13.webp', '빈 도시락 · 해린':'r14.webp', '엄마의 편지 · 해린':'r15.webp', '증언 · 해린':'r16.webp', '하얀 운동화 · 해린':'r17.webp',  '첫 만남 · 해린':'cg01.webp', '해린의 밤':'cg02.webp', '기다리라고 안 할게':'cg03.webp', '같은 배':'cg04.webp', '소금 창고':'cg05.webp', '첫 치료 · 유나':'cg06.webp', '유나의 밤':'cg07.webp', '진료기록':'cg08.webp', '역광 · 세아':'cg09.webp', '세아의 밤':'cg10.webp', '1면':'cg11.webp', '주먹밥 · 봄':'cg12.webp', '봄의 밤':'cg13.webp', '섬 밖의 첫 끼':'cg14.webp', '무월이 뜨는 날':'cg15.webp', '매듭 · 해린':'s01.webp', '담요 · 해린':'s02.webp', '아침 · 해린':'s03.webp', '소독약 · 유나':'s04.webp', '이상 없음 · 유나':'s05.webp', '창문 아래 · 세아':'s06.webp', '새벽 창고 · 세아':'s07.webp', '평상의 별 · 봄':'s08.webp', '물때 · 봄':'s09.webp', '편의점 약속 · 봄':'s10.webp' }, bg:{ 'attic':'attic.webp', 'boat':'boat.webp', 'cargo':'cargo.webp', 'city':'city.webp', 'clinic':'clinic.webp', 'dock':'dock.webp', 'dorm':'dorm.webp', 'hall':'hall.webp', 'hill':'hill.webp', 'hospital':'hospital.webp', 'hq':'hq.webp', 'hroom':'hroom.webp', 'inn':'inn.webp', 'levee':'levee.webp', 'moon':'moon.webp', 'news':'news.webp', 'office':'office.webp', 'office_n':'office_n.webp', 'patrol':'patrol.webp', 'police':'police.webp', 'port':'port.webp', 'rocks':'rocks.webp', 'room_n':'room_n.webp', 'salt_dawn':'salt_dawn.webp', 'salt_day':'salt_day.webp', 'seoul_n':'seoul_n.webp', 'salt_dusk':'salt_dusk.webp', 'title':'title.webp', 'ware':'ware.webp', 'ware_n':'ware_n.webp' } };
 
 /* ---------------- 파서 ---------------- */
 function parseScript(src){
@@ -1027,7 +1041,7 @@ function menuUI(){
     <button class="btn" onclick="closeModal();toTitle()">타이틀로</button></div>`);
 }
 function preloadFaces(){ const keys = {haerin:['laugh','sad','surprise','dark','blush'], yuna:['stern','smile','worry','blush','guilt'], seah:['wink','serious','sad','cry','blush'], bom:['curious','pout','sadsmile','cry','blush'], kang:['angry'], cha:['cold'], park:['flustered'], dukgu:['smile']};
-  Object.entries(keys).forEach(([k, arr]) => arr.forEach(f => { const im = new Image(); im.src = 'img/char_' + k + '_' + f + '.webp'; })); }
+  Object.entries(keys).forEach(([k, arr]) => arr.forEach(f => { const im = new Image(); im.src = 'char_' + k + '_' + f + '.webp'; })); }
 function toTitle(){
   cancelPend(); setSkip(false); AUTO.on = false; syncQ();
   $('#title').classList.add('on'); showChar(null); hideCg(); $('#box').classList.add('hide');
